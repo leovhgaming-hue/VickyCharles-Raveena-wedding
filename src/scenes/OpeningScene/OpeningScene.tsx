@@ -37,6 +37,8 @@ export const OpeningScene = ({ onDone }: { onDone: () => void }) => {
     const ctx = gsap.context(() => {
       if (reduced) { showIntroStatic(el); return }
       master.current = buildIntroTimeline({ root: el, video: video.current })
+      // when the opening finishes, go straight into the website (no second "open" button)
+      master.current.eventCallback('onComplete', () => finishRef.current())
       idle.current = gateIdle(el)
     }, el)
     return () => {
@@ -46,6 +48,7 @@ export const OpeningScene = ({ onDone }: { onDone: () => void }) => {
     }
   }, [reduced])
 
+  const finishRef = useRef<() => void>(() => {})
   const finish = useCallback(() => {
     const el = root.current
     if (!el) return
@@ -53,6 +56,14 @@ export const OpeningScene = ({ onDone }: { onDone: () => void }) => {
     video.current?.pause()
     exitIntro(el, onDone)
   }, [onDone])
+  finishRef.current = finish
+
+  // Reduced motion: show the card briefly, then open the site
+  useEffect(() => {
+    if (!reduced) return
+    const timer = window.setTimeout(() => finishRef.current(), 3500)
+    return () => window.clearTimeout(timer)
+  }, [reduced])
 
   const begin = () => {
     if (started) return
@@ -86,7 +97,7 @@ export const OpeningScene = ({ onDone }: { onDone: () => void }) => {
       <ChurchReveal ref={video} reduced={reduced} />
       <BlessingReveal />
       <CoupleReveal />
-      <InvitationReveal onOpen={finish} />
+      <InvitationReveal />
 
       {/* Scene 01 — darkness, golden light; doubles as the start gate */}
       <div className="scene glow" aria-hidden="true">

@@ -15,6 +15,9 @@ export type IntroRefs = {
   video: HTMLVideoElement | null
 }
 
+/** Seconds the Save the Date card stays on screen before the site opens automatically */
+export const HOLD_ON_CARD = 1.6
+
 export const SCENE = { darkness: 0, church: 2, blessing: 7, couple: 10, invitation: 15, end: 18 } as const
 
 export const buildIntroTimeline = ({ root, video }: IntroRefs) => {
@@ -71,8 +74,9 @@ export const buildIntroTimeline = ({ root, video }: IntroRefs) => {
     .fromTo(q('.invite__date-part'), { autoAlpha: 0, y: 26 }, { autoAlpha: 1, y: 0, duration: 0.9, stagger: 0.14, ease: EASE.reveal }, 'invitation+=0.8')
     .fromTo(q('.invite__line'), { scaleX: 0 }, { scaleX: 1, duration: 1.2, ease: EASE.cinematic, stagger: 0.1 }, 'invitation+=1.3')
     .fromTo(q('.invite__names'), { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.8 }, 'invitation+=1.6')
-    .fromTo(q('.invite__cta'), { autoAlpha: 0, y: 14 }, { autoAlpha: 1, y: 0, duration: 0.8, ease: 'back.out(1.4)' }, 'invitation+=2.1')
+    // hold on the card for a moment, then the overlay moves into the website by itself
     .addLabel('end', SCENE.end)
+    .to({}, { duration: HOLD_ON_CARD })
 
   return tl
 }
@@ -83,6 +87,6 @@ export const showIntroStatic = (root: HTMLElement) => {
   gsap.set(q('.gate__ui, .glow, .church, .blessing, .couple'), { autoAlpha: 0 })
   root.dataset.scene = 'invite'
   gsap.set(q('.invite'), { autoAlpha: 1, clipPath: 'none' })
-  gsap.set(q('.invite__save, .invite__date-part, .invite__names, .invite__cta'), { autoAlpha: 1, y: 0 })
+  gsap.set(q('.invite__save, .invite__date-part, .invite__names'), { autoAlpha: 1, y: 0 })
   gsap.set(q('.invite__line'), { scaleX: 1 })
 }

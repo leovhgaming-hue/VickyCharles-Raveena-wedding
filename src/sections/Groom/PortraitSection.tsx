@@ -9,7 +9,7 @@ type Props = { id: string; role: string; name: string; asset: ImageAsset; side: 
 /** Editorial portrait: image + name. No invented biography — names and roles only. */
 export const PortraitSection = ({ id, role, name, asset, side, tone }: Props) => {
   const root = useRef<HTMLElement>(null)
-  useEffect(() => (root.current ? coupleReveal(root.current, side) : undefined), [side])
+  useEffect(() => (root.current ? coupleReveal(root.current) : undefined), [])
   const [first, ...rest] = name.split(' ')
   return (
     <section id={id} ref={root} className={`section section--${tone} portrait portrait--${side}`} aria-labelledby={`${id}-name`}>

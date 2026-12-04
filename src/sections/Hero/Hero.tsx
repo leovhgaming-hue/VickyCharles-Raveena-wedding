@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react'
-import { ChevronDown, MailOpen, Sparkles } from 'lucide-react'
+import { ChevronDown, Sparkles } from 'lucide-react'
 import { ArtPicture } from '../../components/Picture/Picture'
 import { Ornament } from '../../components/Ornament/Ornament'
 import { scrollToId } from '../../components/Navbar/Navbar'
@@ -36,10 +36,7 @@ export const Hero = ({ active }: { active: boolean }) => {
         <p className="hero__date">{t('hero.date')}</p>
         <p className="hero__tagline">{t('hero.tagline')}</p>
         <div className="hero__actions">
-          <button type="button" className="btn btn--solid btn--gold" onClick={() => scrollToId('invitation')}>
-            <MailOpen size={17} aria-hidden="true" /> {t('hero.open')}
-          </button>
-          <button type="button" className="btn btn--ghost btn--light" onClick={() => scrollToId('ceremony')}>
+          <button type="button" className="btn btn--solid btn--gold" onClick={() => scrollToId('ceremony')}>
             <Sparkles size={17} aria-hidden="true" /> {t('hero.explore')}
           </button>
         </div>

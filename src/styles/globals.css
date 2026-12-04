@@ -281,7 +281,7 @@ html[lang='ta'] .hero__scroll { letter-spacing: 0.02em; text-transform: none; fo
 .portrait__grid { display: grid; gap: 2.2rem; align-items: center; }
 .portrait__frame { width: min(440px, 86vw); justify-self: center; aspect-ratio: 4 / 5; overflow: hidden; position: relative; border-radius: 6px; box-shadow: 0 30px 60px -30px rgba(43, 40, 35, 0.45); }
 .portrait__pic { position: absolute; inset: 0; }
-.portrait__img { will-change: transform; height: 108% !important; top: -4% !important; }
+.portrait__img { object-position: var(--focus, 50% 40%); }
 .portrait__text { text-align: center; }
 .portrait__role { margin-bottom: 0.2rem; }
 .portrait__name { font-family: var(--f-head); font-weight: 300; font-size: clamp(3rem, 13vw, 6.4rem); line-height: 0.95; color: var(--ink); display: flex; flex-direction: column; }

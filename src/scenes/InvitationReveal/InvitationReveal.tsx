@@ -1,9 +1,8 @@
-import { MailOpen } from 'lucide-react'
 import { COUPLE } from '../../config/wedding'
 import { useLanguage } from '../../hooks/useLanguage'
 
-/** Scene 05 — ivory and gold invitation card with the CTA. */
-export const InvitationReveal = ({ onOpen }: { onOpen: () => void }) => {
+/** Scene 05 — ivory and gold Save the Date card. The site opens automatically afterwards. */
+export const InvitationReveal = () => {
   const { t } = useLanguage()
   const parts = t('intro.date').split(' ')
   return (
@@ -16,9 +15,6 @@ export const InvitationReveal = ({ onOpen }: { onOpen: () => void }) => {
         </p>
         <span className="invite__line" aria-hidden="true" />
         <p className="invite__names">{COUPLE.groom} <span>&amp;</span> {COUPLE.bride}</p>
-        <button type="button" className="btn btn--solid btn--gold invite__cta" onClick={onOpen}>
-          <MailOpen size={18} aria-hidden="true" /> {t('intro.open')}
-        </button>
       </div>
     </div>
   )
