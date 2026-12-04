@@ -1,0 +1,38 @@
+/* ── Typography system ─────────────────────────────────────────────
+   Latin first, Tamil fallback per glyph: English names inside Tamil
+   text stay in Cormorant/Montserrat, Tamil glyphs use Noto Tamil.   */
+:root {
+  --f-head: 'Cormorant Garamond', 'Noto Serif Tamil', Georgia, 'Times New Roman', serif;
+  --f-body: 'Montserrat', 'Noto Sans Tamil', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --f-script: 'Great Vibes', 'Noto Serif Tamil', cursive;
+  --f-tamil-serif: 'Noto Serif Tamil', 'Cormorant Garamond', serif;
+}
+
+html { font-family: var(--f-body); -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+h1, h2, h3, .display-1, .display-2 { font-family: var(--f-head); font-weight: 400; line-height: 1.08; text-wrap: balance; margin: 0; }
+p { text-wrap: pretty; }
+
+.display-2 { font-size: clamp(2.3rem, 7.4vw, 4.2rem); color: var(--ink); letter-spacing: 0.005em; }
+.display-2--light { color: var(--ivory); }
+
+.eyebrow-script {
+  font-family: var(--f-script);
+  font-size: clamp(1.9rem, 6vw, 2.6rem);
+  color: var(--gold-deep);
+  line-height: 1.1;
+  margin: 0 0 0.35rem;
+}
+.eyebrow-script--light { color: var(--champagne); }
+
+.lead { font-family: var(--f-head); font-size: clamp(1.25rem, 3.6vw, 1.6rem); line-height: 1.6; color: var(--ink-soft); }
+
+.caps { text-transform: uppercase; letter-spacing: 0.28em; font-size: 0.78rem; font-weight: 500; }
+
+/* ── Tamil adjustments ───────────────────────────────────────────── */
+html[lang='ta'] body { line-height: 1.75; }
+html[lang='ta'] .display-2 { font-family: var(--f-tamil-serif); font-weight: 600; font-size: clamp(1.75rem, 5.6vw, 3rem); line-height: 1.35; }
+html[lang='ta'] .eyebrow-script { font-family: var(--f-tamil-serif); font-size: clamp(1.05rem, 3.6vw, 1.3rem); font-weight: 400; letter-spacing: 0.02em; margin-bottom: 0.6rem; }
+html[lang='ta'] .lead { font-family: var(--f-tamil-serif); font-size: clamp(1.02rem, 3.2vw, 1.22rem); line-height: 1.95; }
+/* Letter-spacing and uppercase break Tamil clusters — never apply them to Tamil text */
+html[lang='ta'] .caps,
+html[lang='ta'] [data-caps] { letter-spacing: 0.02em !important; text-transform: none !important; }

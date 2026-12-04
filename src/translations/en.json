@@ -1,0 +1,202 @@
+{
+  "meta": {
+    "title": "VickyCharles & Raveena · 10 February 2027",
+    "skipToContent": "Skip to content"
+  },
+  "nav": {
+    "home": "Home",
+    "invitation": "Invitation",
+    "couple": "Couple",
+    "story": "Our Story",
+    "ceremony": "Ceremony",
+    "reception": "Reception",
+    "countdown": "Countdown",
+    "gallery": "Gallery",
+    "venue": "Venues",
+    "rsvp": "RSVP",
+    "menu": "Open menu",
+    "close": "Close menu",
+    "replayIntro": "Replay intro"
+  },
+  "lang": {
+    "switchTo": "தமிழ்",
+    "aria": "Switch language to Tamil"
+  },
+  "music": {
+    "play": "Play music",
+    "pause": "Pause music",
+    "volume": "Volume",
+    "unavailable": "Music coming soon",
+    "label": "Music"
+  },
+  "intro": {
+    "monogram": "V & R",
+    "begin": "Begin",
+    "beginHint": "Tap to begin · music plays if available",
+    "skip": "Skip intro",
+    "blessing": "United in Love, Blessed by God",
+    "gettingMarried": "Are getting married",
+    "saveTheDate": "Save the Date",
+    "date": "10 February 2027",
+    "open": "Open Invitation",
+    "theme": "A Promise Blessed by God"
+  },
+  "hero": {
+    "eyebrow": "A Promise Blessed by God",
+    "date": "10 February 2027",
+    "tagline": "Together begins forever.",
+    "open": "Open Invitation",
+    "explore": "Explore Wedding",
+    "scroll": "Scroll"
+  },
+  "invitation": {
+    "eyebrow": "With joy",
+    "title": "You are invited",
+    "body": "With the blessings of God and our beloved families, we joyfully invite you to celebrate the beginning of our beautiful journey together. Your presence and blessings will make our celebration complete."
+  },
+  "couple": {
+    "groom": "The Groom",
+    "bride": "The Bride"
+  },
+  "story": {
+    "eyebrow": "Our Story",
+    "theme": "A Promise Blessed by God",
+    "tagline": "Two Hearts. One Promise. A Lifetime of Love."
+  },
+  "ceremony": {
+    "eyebrow": "Holy Matrimony",
+    "title": "The Wedding Ceremony",
+    "date": "10 February 2027",
+    "time": "4:00 PM – 5:00 PM",
+    "venue": "St John the Baptist Church",
+    "locality": "Poonamallee, Chennai"
+  },
+  "reception": {
+    "eyebrow": "An evening of celebration",
+    "title": "Wedding Reception",
+    "date": "10 February 2027",
+    "time": "7:00 PM Onwards",
+    "venue": "Idhayam Mahal",
+    "locality": "Poonamallee, Chennai"
+  },
+  "event": {
+    "date": "Date",
+    "time": "Time",
+    "venue": "Venue",
+    "maps": "Google Maps",
+    "directions": "Get Directions",
+    "pinNote": "Map search link · exact venue pin to be confirmed"
+  },
+  "calendar": {
+    "add": "Add to Calendar",
+    "google": "Google Calendar",
+    "ics": "Apple / Outlook (.ics)",
+    "ceremonyTitle": "Wedding of VickyCharles & Raveena — Ceremony",
+    "receptionTitle": "Wedding Reception of VickyCharles & Raveena"
+  },
+  "countdown": {
+    "eyebrow": "Counting down",
+    "title": "Until we say “I do”",
+    "days": "Days",
+    "hours": "Hours",
+    "minutes": "Minutes",
+    "seconds": "Seconds",
+    "today": "Today is the day — we are getting married!",
+    "past": "Thank you for celebrating with us.",
+    "target": "10 February 2027 · 4:00 PM IST"
+  },
+  "gallery": {
+    "eyebrow": "Moments",
+    "title": "Our Moments",
+    "open": "Open photo {n} of {total}",
+    "close": "Close",
+    "prev": "Previous photo",
+    "next": "Next photo",
+    "counter": "{n} / {total}",
+    "placeholder": "Temporary placeholder"
+  },
+  "venue": {
+    "eyebrow": "Finding your way",
+    "title": "Venue Navigation",
+    "ceremony": "Ceremony",
+    "reception": "Reception",
+    "showMap": "Show map",
+    "hideMap": "Hide map",
+    "mapTitle": "Map of {venue}"
+  },
+  "rsvp": {
+    "eyebrow": "Kindly reply",
+    "title": "Will you join us?",
+    "intro": "Please confirm your attendance through WhatsApp.",
+    "name": "Your name",
+    "namePlaceholder": "Full name",
+    "attendees": "Number of attendees",
+    "status": "Attendance",
+    "attend": "I will attend",
+    "decline": "I am unable to attend",
+    "submit": "Send RSVP on WhatsApp",
+    "errName": "Please enter your name.",
+    "errAttendees": "Please enter a number between 1 and 20.",
+    "errStatus": "Please choose an option.",
+    "success": "Thank you! WhatsApp has opened with your message — just tap send.",
+    "retry": "WhatsApp didn't open? Tap here.",
+    "notConfigured": "WhatsApp RSVP will be available shortly. Meanwhile, you can copy your message and send it to the family.",
+    "copy": "Copy message",
+    "copied": "Message copied",
+    "copyFailed": "Couldn't copy automatically — please select and copy the message below.",
+    "msgAttend": "Hello! I am confirming my attendance for the wedding of VickyCharles and Raveena on 10 February 2027.",
+    "msgDecline": "Hello! I am replying to the invitation for the wedding of VickyCharles and Raveena on 10 February 2027.",
+    "msgName": "Name",
+    "msgAttendees": "Attendees",
+    "msgStatus": "Status"
+  },
+  "closing": {
+    "message": "Your presence and blessings will make our celebration complete.",
+    "share": "Share Invitation",
+    "top": "Back to Top",
+    "shareText": "You are warmly invited to the wedding of VickyCharles P & Raveena B — 10 February 2027, Poonamallee, Chennai.",
+    "linkCopied": "Link copied"
+  },
+  "footer": {
+    "note": "With love and gratitude"
+  },
+  "credit": {
+    "poweredBy": "Powered by",
+    "instagram": "{name} on Instagram"
+  },
+  "alt": {
+    "streetCart": "VickyCharles and Raveena beside a lit roadside cart at night",
+    "cartLaugh": "The couple sharing a laugh by a street-food cart",
+    "cartSeated": "The couple seated together beside a street cart",
+    "silhouetteKiss": "The couple in silhouette, foreheads close, backlit at night",
+    "lighthouseWalk": "The couple walking on the beach with a lighthouse behind them",
+    "lighthouse": "The couple standing before a red-and-white lighthouse",
+    "hut": "The couple seated under a glowing thatched beach hut",
+    "foreheads": "The couple resting their foreheads together",
+    "hutStanding": "The couple standing together under a bamboo hut",
+    "hutSeated": "The couple smiling at each other beside a bamboo seat",
+    "beachEmbrace": "The couple embracing on the beach at night",
+    "sandSeated": "The couple seated on the sand under the night sky",
+    "nightBeach": "The couple seated close together on the night beach",
+    "handsHeld": "Close-up of the couple holding hands",
+    "heartSwing": "The couple inside a glowing heart-shaped swing at night",
+    "roadEmbrace": "The couple embracing beside a city road at night",
+    "roadWalk": "The couple walking arm in arm along a city road",
+    "laughWalk": "The couple laughing together on a promenade",
+    "plaza": "The couple standing together in a lit plaza",
+    "streetWide": "The couple walking across a cobbled street at night",
+    "closeSmile": "VickyCharles and Raveena smiling, seated close together",
+    "rings": "The couple's hands resting together",
+    "gaze": "VickyCharles and Raveena looking at each other",
+    "bench": "The couple seated on a bench, laughing",
+    "embraceSeated": "Raveena embracing VickyCharles from behind",
+    "embraceStanding": "Raveena embracing VickyCharles under the city lights",
+    "avenue": "The couple standing close on a lamp-lit avenue",
+    "avenueWide": "The couple standing on a lamp-lit avenue at night",
+    "cafe": "The couple seated at a café table at night",
+    "groom": "Portrait of the groom, VickyCharles P",
+    "bride": "Portrait of the bride, Raveena B",
+    "church": "St John the Baptist Church, Poonamallee, illuminated at night",
+    "placeholder": "Temporary placeholder — photograph to be added"
+  }
+}
