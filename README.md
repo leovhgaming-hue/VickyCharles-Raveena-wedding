@@ -33,6 +33,18 @@ Also to confirm:
 - **Church footage permission.** The church video came from the church's Facebook page. Get the church's permission before publishing it publicly.
 - **Individual portraits.** No solo portraits were supplied. The groom and bride sections use crops of real couple photos (AK_03119, AK_03114). See "Replacing photos" below.
 
+## Publishing on GitHub Pages (free)
+
+The repo includes `.github/workflows/deploy.yml`, which builds and publishes the site automatically.
+
+1. Create a **public** repository on github.com (e.g. `vickycharles-raveena-wedding`). Don't add a README.
+2. Upload this folder's contents. The easiest way is GitHub Desktop: File → Add local repository → choose this folder → "create a repository" → Publish. The `.gitignore` keeps `node_modules` and `dist` out.
+3. On GitHub, go to the repo's **Settings → Pages**, and under **Source** choose **GitHub Actions**.
+4. Open the **Actions** tab and wait for "Deploy to GitHub Pages" to show a green tick (about 1–2 minutes).
+5. The site is live at `https://<your-username>.github.io/<repo-name>/`.
+
+Every later push to `main` republishes automatically.
+
 ## Deploying to Vercel
 
 1. Push this folder to a Git repository, then import it in Vercel. It detects Vite automatically, and `vercel.json` sets the build and cache headers.
